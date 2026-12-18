@@ -26,7 +26,12 @@ My long-term goal is to build robots whose capabilities grow through the composi
 Recent News
 ======
 
-<p>(2026/12) Our paper <a href="https://schortenger.github.io/tube-diffusion-policy/"> Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation </a> is accepted to IEEE Transactions on Robotics (T-RO)!
+<p>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
+<span style="font-family: 'Lobster', cursive; font-size: 24px; color: red;">
+    New
+</span>
+(2026/12) Our paper <a href="https://schortenger.github.io/tube-diffusion-policy/"> Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation </a> is accepted to IEEE Transactions on Robotics (T-RO)!
 
 <p>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
@@ -35,19 +40,9 @@ Recent News
 </span>
 (2026/01) Our workshop <a href="https://manipulation-robustness.github.io/icra2026/"> Workshop on Manipulation Robustness: Towards Human-Level Robustness under Real-World Challenges </a> is accepted to ICRA 2026.
 
-<p>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
-<span style="font-family: 'Lobster', cursive; font-size: 24px; color: red;">
-    New
-</span>
-(2025/10) Our paper <a href="https://arxiv.org/abs/2412.17462"> Sampling-Based Constrained Motion Planning with Product of Experts </a> is accepted to International Journal of Robotics Research (IJRR)!
+<p>(2025/10) Our paper <a href="https://arxiv.org/abs/2412.17462"> Sampling-Based Constrained Motion Planning with Product of Experts </a> is accepted to International Journal of Robotics Research (IJRR)!
 
-<p>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
-<span style="font-family: 'Lobster', cursive; font-size: 24px; color: red;">
-    New
-</span>
-(2025/10) Our paper <a href="https://arxiv.org/pdf/2408.06843v2"> Learning Problem Decomposition for Efficient Sequential Multi-object Manipulation Planning </a> is accepted to IEEE Robotics and Automation Letters (RA-L)!
+<p>(2025/10) Our paper <a href="https://arxiv.org/pdf/2408.06843v2"> Learning Problem Decomposition for Efficient Sequential Multi-object Manipulation Planning </a> is accepted to IEEE Robotics and Automation Letters (RA-L)!
 
 
 
