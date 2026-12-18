@@ -55,12 +55,7 @@ Recent News
 (2025/06) Our paper <a href="https://sites.google.com/view/alspg-oc"> Efficient and Real-Time Motion Planning for Robotics Using Projection-Based Optimization </a> is accepted to IROS 2025!
  -->
 
-<p>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
-<span style="font-family: 'Lobster', cursive; font-size: 24px; color: red;">
-    New
-</span>
-(2025/04) Our paper <a href="https://arxiv.org/pdf/2412.11829"> Robust Contact-rich Manipulation
+<p>(2025/04) Our paper <a href="https://arxiv.org/pdf/2412.11829"> Robust Contact-rich Manipulation
 through Implicit Motor Adaptation </a> is accepted to International Journal of Robotics Research (IJRR)!
 
 
