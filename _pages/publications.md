@@ -25,18 +25,6 @@ You can find my full articles on <a href="https://scholar.google.com.hk/citation
 
 <table >
 <tbody>
-<tr> <td style="width:120px; height:120px; vertical-align: top;"> <img style="float: left; margin-right: 10px; border: 2px solid #bbb;" src="{{ '/images/TDP_jar.gif' | relative_url }}" width="120px" height="150px"> </td>
-<td style= "height=120px; vertical-align: top;"> <p>
-<strong> Teng Xue </strong>, Alberto Rigo, Bingjian Huang, Jiayi Shen, Zhengtong Xu, Nick Colonnese, Amir Memar. <br> <strong> <a href="https://arxiv.org/pdf/2604.23609"> Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation </a> </strong> <br>
-<i> IEEE Transactions on Robotics (T-RO), conditionally accepted.
-<br> <a href="https://schortenger.github.io/tube-diffusion-policy/"> [website] </a> </i>  </p> </td>
-</tr>
-</tbody>
-</table>
-
-
-<table >
-<tbody>
 <tr> <td style="width:120px; height=120px; vertical-align: top;"> <img style="float: left; margin-right: 10px " src="https://schortenger.github.io/images/ttts_5x.gif" width="120px" height="150px" border="2px solid #bbb"> </td>
 <td style= "height=120px; vertical-align: top;"> <p>
 <strong> Teng Xue </strong>, Yan Zhang, Amirreza Razmjoo, Sylvain Calinon. <br> <strong> <a href="https://arxiv.org/abs/2507.04949"> Monte Carlo Tree Search with Tensor Factorization for Robot Optimization </a> </strong> <br>
@@ -47,6 +35,16 @@ You can find my full articles on <a href="https://scholar.google.com.hk/citation
 
 <div class="pub-section">Journals</div>
 
+<table >
+<tbody>
+<tr> <td style="width:120px; height:120px; vertical-align: top;"> <img style="float: left; margin-right: 10px; border: 2px solid #bbb;" src="{{ '/images/TDP_jar.gif' | relative_url }}" width="120px" height="150px"> </td>
+<td style= "height=120px; vertical-align: top;"> <p>
+<strong> Teng Xue </strong>, Alberto Rigo, Bingjian Huang, Jiayi Shen, Zhengtong Xu, Nick Colonnese, Amir Memar. <br> <strong> <a href="https://arxiv.org/pdf/2604.23609"> Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation </a> </strong> <br>
+<i> IEEE Transactions on Robotics (T-RO), 2026.
+<br> <a href="https://schortenger.github.io/tube-diffusion-policy/"> [website] </a> </i>  </p> </td>
+</tr>
+</tbody>
+</table>
 
 <table >
 <tbody>
@@ -146,7 +144,7 @@ Quanquan Shao; Jie Hu; Weiming Wang; Yi Fang; <strong> Teng Xue </strong>; Jin Q
 
 <div class="pub-section">Conferences</div>
 
-<table >
+<!-- <table >
 <tbody>
 <tr> <td style="width:120px; height=120px; vertical-align: top;"> <img style="float: left; margin-right: 10px " src="https://schortenger.github.io/images/chi_iros.jpg" width="120px" height="150px" border="2px solid #bbb"> </td>
 <td style= "height=120px; vertical-align: top;"> <p>
@@ -155,7 +153,7 @@ Xuemin Chi, Hakan Girgin, Tobias Löw, Yangyang Xie, <strong> Teng Xue</strong> 
 <br> <a href="https://sites.google.com/view/alspg-oc"> [website] </a> <a href="https://github.com/xueminchi/ALSPG_2025_IROS"> [Code] </a>  </i>  </p> </td>
 </tr>
 </tbody>
-</table>
+</table> -->
 
 
 <table >

@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I obtained my PhD from École Polytechnique Fédérale de Lausanne (EPFL), where I conducted my doctoral research at the Robot Learning and Interaction Group (RLI), Idiap Research Institute, under the supervision of Dr. [Sylvain Calinon](https://calinon.ch/). Prior to joining Idiap/EPFL, I had the opportunity to work as a visiting student at [ETH RSL](https://rsl.ethz.ch/) and [Stanford Artificial Intelligence Lab (SAIL)](https://ai.stanford.edu/). I did my internships in [DJI](https://www.robomaster.com/en-US/campus/summer) (2016), [Flexiv Robotics](https://www.flexiv.com/) (2021) and [Meta Reality Labs](https://tech.facebook.com/reality-labs/) (2025-2026).
+I obtained my PhD from École Polytechnique Fédérale de Lausanne (EPFL), under the supervision of Dr. [Sylvain Calinon](https://calinon.ch/). Prior to joining Idiap/EPFL, I had the opportunity to work as a visiting student at [ETH RSL](https://rsl.ethz.ch/) and [Stanford Artificial Intelligence Lab (SAIL)](https://ai.stanford.edu/). I did my internships in [DJI](https://www.robomaster.com/en-US/campus/summer) (2016), [Flexiv Robotics](https://www.flexiv.com/) (2021) and [Meta Reality Labs](https://tech.facebook.com/reality-labs/) (2025-2026).
 
 <!-- Before joining Idiap/EPFL, I was fortunate to work as a visiting student at [ETH RSL](https://rsl.ethz.ch/), supervised by Dr. [David Hoeller](https://scholar.google.com/citations?user=sfED7EkAAAAJ&hl=fr), Dr. [Martin Wermelinger](https://scholar.google.com/citations?user=h5qMj4AAAAAJ&hl=en) and Prof. [Marco Hutter](https://rsl.ethz.ch/the-lab/people/person-detail.MTIxOTEx.TGlzdC8yNDQxLC0xNDI1MTk1NzM1.html), and [Stanford Artificial Intelligence Lab (SAIL)](https://ai.stanford.edu/), supervised by Dr. [Shenli Yuan](https://yuanshenli.com/) and Prof. [J. Kenneth Salisbury](https://sr.stanford.edu/?page_id=1217). I did my internships in [Flexiv Robotics](https://www.flexiv.com/) (2021) and [DJI](https://www.robomaster.com/en-US/campus/summer) (2016). Currently, I am interning at [Meta Reality Labs](https://tech.facebook.com/reality-labs/). <span style="color: red;">I am on the job market looking for academic and industrial positions! Feel free to reach out.</span> -->
 
@@ -18,13 +18,16 @@ My research focuses on **inference-efficient compositional intelligence** for ro
 
 - **Making composition and search computationally tractable.** How should knowledge be represented so that combining constraints or exploring alternatives remains efficient? Our [motion planning with products of experts (IJRR 2025)](https://arxiv.org/abs/2412.17462) combines distributions encoding optimality and feasibility to concentrate sampling on admissible motions. In [Tensor Train Tree Search](https://arxiv.org/abs/2507.04949), we exploit correlations across search branches through tensor factorization to reduce computation and storage. These works use structured representations to make the underlying planning operations more efficient.
 
-- **Adapting reusable behaviors through feedback.** How can a learned behavior respond to new physical conditions and observations at execution time? [Implicit Motor Adaptation (IJRR 2025)](https://arxiv.org/abs/2412.11829) retrieves adapted policies from a tensor representation using distributions over uncertain physical parameters, without policy retraining. [Tube Diffusion Policy](https://arxiv.org/abs/2604.23609) combines generative action prediction with visual-tactile feedback corrections, enabling reactive feedback control at over 100 Hz with fewer denoising steps. These approaches connect reusable representations to the demands of online control.
+- **Adapting reusable behaviors through feedback.** How can a learned behavior respond to new physical conditions and observations at execution time? [Implicit Motor Adaptation (IJRR 2025)](https://arxiv.org/abs/2412.11829) retrieves adapted policies from a tensor representation using distributions over uncertain physical parameters, without policy retraining. [Tube Diffusion Policy (TRO 2026)](https://arxiv.org/abs/2604.23609) combines generative action prediction with visual-tactile feedback corrections, enabling reactive feedback control at over 100 Hz with fewer denoising steps. These approaches connect reusable representations to the demands of online control.
 
 My long-term goal is to build robots whose capabilities grow through the composition of accumulated knowledge, with representations that support both flexible generalization and efficient decisions under physical uncertainty.
 
 
 Recent News
 ======
+
+<p>(2026/12) Our paper <a href="https://schortenger.github.io/tube-diffusion-policy/"> Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation </a> is accepted to IEEE Transactions on Robotics (T-RO)!
+
 <p>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&display=swap">
 <span style="font-family: 'Lobster', cursive; font-size: 24px; color: red;">
